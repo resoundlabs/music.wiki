@@ -13,4 +13,6 @@
 * hotkey to pull up list of samples to drop into a project/track (drag drop from finder)
 * integration with inyo
 * naming tracks from across the room
+* using smart folders to group things (projects, mixdowns, manuals, etc) hold down alt when clicking plus
+* quick and dirty mix of a song
 * 
