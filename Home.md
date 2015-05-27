@@ -1,6 +1,6 @@
 # FWIW - Some thoughts
 
-I use a Mac - so if there are computer specific things below, they will be mac-ish. Also, Maschine posts are specific to Maschine Studio.
+Caveats: I use a Mac - so if there are computer specific things below, they will be mac-ish. Also, Maschine posts are specific to Maschine Studio (might be applicable to regular Maschine, but I haven't checked).
 
 * [Managing plugins](Some-things-I-have-learned-about-plugins)
 * [Maschine - a better way to browse plugins](Maschine---a-better-way-to-browse-plugins)
