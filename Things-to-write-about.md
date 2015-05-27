@@ -1,4 +1,4 @@
-* using plugin with gate or sidechain to "automate" mutes
+* using plugin with gate or sidechain to "automate" [mutes](Maschine, muting on the fly)
 * using an external daw to record playing patterns (and how to set scene change timing)
 * moving from a song standalone - as a plugin
 * best way to update plugins
