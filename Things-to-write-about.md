@@ -1,0 +1,11 @@
+* using plugin with gate or sidechain to "automate" mutes
+* using an external daw to record playing patterns (and how to set scene change timing)
+* moving from a song standalone - as a plugin
+* best way to update plugins
+* exporting a session to a daw (export all tracks and delete the empty ones...) way easier than assign a ton of i/o
+* using external midi controller for automation
+* automation - If you hit shift+autowrite it pins autowrite until you hit autowrite again 
+* http://www.native-instruments.com/forum/threads/pro-tip-control-your-computer-with-maschine-hardware.191673/
+* templates, groups, etc - workflow tricks
+* http://www.native-instruments.com/forum/threads/automating-mutes-via-mute-plugin-daw-required-w-editor-template.213047/
+* http://www.native-instruments.com/forum/threads/the-tips-tricks-thread.92233/page-10
