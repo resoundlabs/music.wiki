@@ -4,7 +4,7 @@ Caveats: I use a Mac - so if there are computer specific things below, they will
 
 * [Managing plugins](Some-things-I-have-learned-about-plugins)
 * [Maschine, a better way to browse plugins](Maschine:-a-better-way-to-browse-plugins)
-* [Maschine - creating custom graphics for plugins and sound libraries](Maschine:-creating-custom-graphics-for-plugins-and-sound-libraries)
+* [Maschine, creating custom graphics for plugins and sound libraries](Maschine,-creating-custom-graphics-for-plugins-and-sound-libraries)
 
 #  A Little Studio
 
