@@ -1,10 +1,10 @@
 # FWIW - Some thoughts
 
-I use a Mac - so if there are computer specific things below, they will be mac-ish.
+I use a Mac - so if there are computer specific things below, they will be mac-ish. Also, Maschine posts are specific to Maschine Studio.
 
 * [Managing plugins](Some-things-I-have-learned-about-plugins)
 * [Maschine - a better way to browse plugins](Maschine---a-better-way-to-browse-plugins)
-* [Maschine - creating custom graphics for plugins and sound libraries](to-do)
+* [Maschine - creating custom graphics for plugins and sound libraries](Maschine---creating-custom-graphics-for-plugins-and-sound-libraries)
 
 #  A Little Studio
 
