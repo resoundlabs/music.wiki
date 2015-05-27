@@ -1,0 +1,3 @@
+# This is cool!
+
+Plugins saved in the "user" area are sorted by developer. You can create custom graphics for both the software and the hardware. Here's how...
