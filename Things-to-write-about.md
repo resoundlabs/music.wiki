@@ -9,3 +9,8 @@
 * templates, groups, etc - workflow tricks
 * http://www.native-instruments.com/forum/threads/automating-mutes-via-mute-plugin-daw-required-w-editor-template.213047/
 * http://www.native-instruments.com/forum/threads/the-tips-tricks-thread.92233/page-10
+* hotkey to pull up list of projects to instantly open
+* hotkey to pull up list of samples to drop into a project/track (drag drop from finder)
+* integration with inyo
+* naming tracks from across the room
+* 
