@@ -15,4 +15,4 @@
 * naming tracks from across the room
 * using smart folders to group things (projects, mixdowns, manuals, etc) hold down alt when clicking plus
 * quick and dirty mix of a song - pick an extension and stick with it (easy to find with smart folder)
-* 
+* create folder with groups in it for easy selection - could do this with inyo and pop a browse screen with all files - click on one to load
